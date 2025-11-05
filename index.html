@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💕 Nuestros Recuerdos 💕</title>
+  <link rel="stylesheet" href="./css/style-index.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <button id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </button>
+    <h1>💕 Nuestros Recuerdos 💕</h1>
+  </header>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside>
+    <div class="logo">
+      <i class="fas fa-heart" style="font-size: 50px; color: #e91e63; animation: heartbeat 1.5s infinite;"></i>
+      <h2 style="margin: 10px 0; color: #e91e63;">Te amo</h2>
+      <p style="font-size: 12px; color: #ff69b4; margin: 5px 0; font-style: italic;">De: Andree</p>
+    </div>
+
+    <!-- ===== BOTÓN AGREGAR AÑO ===== -->
+    <button id="add-year-btn" style="
+      width: 90%;
+      margin: 15px auto;
+      padding: 10px;
+      background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    " title="Agregar nuevo año">
+      <i class="fas fa-plus"></i> Agregar Año
+    </button>
+
+    <div class="years">
+      <!-- Los años se generan aquí dinámicamente -->
+    </div>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <div class="content-header">
+      <h2 id="month-title">Elige un mes, mi amor</h2>
+      <p id="month-subtitle" style="text-align: center; color: #e91e63; margin-top: 5px; font-style: italic;"></p>
+    </div>
+    
+    <div id="days-container"></div>
+    
+    <button id="add-day">
+      <i class="fas fa-plus"></i> Agregar Día
+    </button>
+  </main>
+
+  <style>
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.3); }
+      50% { transform: scale(1); }
+    }
+
+    @keyframes floatHearts {
+      0% { transform: translateY(0px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+    }
+
+    .floating-heart {
+      position: fixed;
+      font-size: 30px;
+      color: #ff69b4;
+      opacity: 0.7;
+      pointer-events: none;
+      animation: floatHearts 3s linear forwards;
+    }
+  </style>
+
+  <script src="./js/index.js"></script>
+</body>
+</html>

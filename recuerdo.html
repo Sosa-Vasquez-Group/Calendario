@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Lienzo</title>
+  <link rel="stylesheet" href="./css/style-recuerdo.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+</head>
+<body>
+  <!-- ===== SIDEBAR TOOLBAR ===== -->
+  <aside id="toolbar">
+    <div class="logo">
+      <i class="fas fa-heart"></i>
+    </div>
+
+    <div class="tool-group">
+      <button id="add-text" title="Agregar Amor">
+        <i class="fas fa-heart"></i>
+      </button>
+      <label for="upload-image" title="Nuestra Foto">
+        <i class="fas fa-image"></i>
+      </label>
+      <input type="file" id="upload-image" accept="image/*" style="display: none;">
+      <button id="delete-object" title="Eliminar">
+        <i class="fas fa-trash"></i>
+      </button>
+    </div>
+
+    <div class="tool-group">
+      <input type="color" id="background-color" value="#fff5f7" title="Color de Fondo">
+      <input type="color" id="color-picker" value="#e91e63" title="Color de Texto">
+    </div>
+
+    <div class="tool-group">
+      <select id="font-family">
+        <option value="Poppins">Poppins</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Cursive">Elegante</option>
+        <option value="Arial">Simple</option>
+      </select>
+    </div>
+
+    <div class="tool-group">
+      <button id="bold" title="Negrita"><b>B</b></button>
+      <button id="italic" title="Itálica"><i>I</i></button>
+      <button id="increase-font" title="Agrandar">
+        <i class="fas fa-plus"></i>
+      </button>
+      <button id="decrease-font" title="Empequeñecer">
+        <i class="fas fa-minus"></i>
+      </button>
+    </div>
+
+    <div class="tool-group">
+      <button id="align-left" title="Izquierda">
+        <i class="fas fa-align-left"></i>
+      </button>
+      <button id="align-center" title="Centro">
+        <i class="fas fa-align-center"></i>
+      </button>
+      <button id="align-right" title="Derecha">
+        <i class="fas fa-align-right"></i>
+      </button>
+    </div>
+
+    <div class="tool-group">
+      <button id="save-canvas" title="Guardar Momento">
+        <i class="fas fa-heart"></i>
+      </button>
+      <button id="download-image" title="Descargar">
+        <i class="fas fa-download"></i>
+      </button>
+      <button id="go-back" title="Volver">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN CANVAS ===== -->
+  <main class="recuerdo-lienzo">
+    <canvas id="recuerdoCanvas"></canvas>
+  </main>
+
+  <script src="./js/recuerdo.js"></script>
+</body>
+</html>
